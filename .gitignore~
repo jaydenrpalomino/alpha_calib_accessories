@@ -1,0 +1,8 @@
+*.root
+*.o
+root_dir/
+*.so
+*.ipynb
+__pycache__/
+Tutu_and_extras/
+.ipynb_checkpoints/
